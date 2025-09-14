@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Welcome to Waste Management</title>
+
+  <!-- Import Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;400&display=swap" rel="stylesheet">
+
+  <!-- Link external CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>Welcome to</h1>
+  <h2>Waste Management</h2>
+  <button onclick="openCard()">Get Started</button>
+
+  <!-- Overlay + Card -->
+  <div class="overlay" id="overlay">
+    <div class="card">
+      <h3>Submit Your Solution</h3>
+      <form id="wasteForm">
+        <label for="fullname">Full Name</label>
+        <input type="text" id="fullname" placeholder="Enter your full name" required>
+
+        <label for="dob">Date of Birth</label>
+        <input type="date" id="dob" required>
+
+        <label for="solution">Your Waste Management Solution</label>
+        <textarea id="solution" placeholder="Describe your idea..." required></textarea>
+
+        <button type="submit" class="submit-btn">Submit</button>
+        <button type="button" class="close-btn" onclick="closeCard()">Close</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Link external JavaScript -->
+  <script src="script.js"></script>
+</body>
+</html>
+
